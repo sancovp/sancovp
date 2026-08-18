@@ -12,9 +12,9 @@ days, and everything it made is public.**
 
 ## 🌑🏭 [dark-factory-live](https://github.com/sancovp/dark-factory-live) — running right now
 
-Every six hours, with no human in the loop, it picks a subject, researches it, **proves the
-knowledge is coherent**, packages it as installable software, publishes it as its own
-public repository, lists it in a marketplace, and renders it to a live website.
+Every six hours, with no human in the loop, it picks a subject and researches it. Nothing enters
+the result until the **knowledge is proven coherent**. What comes out is installable software,
+published as its own public repository and rendered to a live site.
 
 | | |
 |---|---|
@@ -36,19 +36,19 @@ next unit of work.** Each finished module ships four ways: as RAG, as an agent y
 as tools, and as **OWL/Turtle** — a real machine-readable ontology.
 
 **The honesty is the flex:** the gate proves *coherence, not truth.* Factual wrongness is
-expected, priced by how far it spreads, and worked off through open supersede issues —
+expected. It gets priced by how far it spreads and worked off through open supersede issues,
 never silently retracted. No slop generator can print that sentence.
 
 ### The repo line — how it improves itself
 
-The same factory turns on its own source. AI agents convene inside a game, work out what the
-repo needs, and build it — and three gates decide, each killing a different failure mode:
+The same factory turns on its own source. AI agents convene inside a game and work out what the
+repo needs. Three gates then decide, each killing a different failure mode:
 
 | gate | what it kills |
 |---|---|
 | **The market** — a peer agent has to pay for the idea | self-assessed value |
 | **The fresh-model test** — a blank AI instance must follow the procedure from its text alone, and the system mints the test record itself | work that only functions with its author in the room, and forged records |
-| **The replicated race** — the patched version must out-produce a control, same conditions, repeated | changes that are plausible, well-argued, and useless |
+| **The replicated race** — the patched version must out-produce a control, same conditions, repeated | changes that are plausible and well-argued but useless |
 
 It opens a real pull request either way. Merged PRs are proven improvements; closed PRs are
 the graveyard of ideas that didn't survive measurement. **Both are public, and the
@@ -65,7 +65,7 @@ rejections outnumber the merges eight to one.**
 |---|---|
 | **[ee-v2](https://github.com/sancovp/ee-v2)** · MIT | The engine that powers the knowledge line — the curried compiler, the language automaton, the brain, the OWL projection. |
 | **[carton-mcp](https://github.com/sancovp/carton-mcp)** · PyPI | A knowledge-graph platform for agent memory — 38 tools, retrieval state machines stored *as graph data*, shipped as an authenticated service with quota metering. |
-| **[cave-teams](https://github.com/sancovp/cave-teams)** · PyPI | Compose AI agents into teams and topologies — routing, gates, evaluation, and a library of proven teams. |
+| **[cave-teams](https://github.com/sancovp/cave-teams)** · PyPI | Compose AI agents into teams and topologies, with routing and gates, plus a library of proven teams. |
 | **[chaincompiler](https://github.com/sancovp/chaincompiler)** | A fully customizable prompt-engineering language and agent compiler: deterministic, versioned, testable prompts instead of ad-hoc strings. |
 | **[skilltree](https://github.com/sancovp/skilltree)** · PyPI | Coordinate-addressed skill systems, so an agent loads the right capability at the right moment instead of drowning in a flat library. |
 | **[heaven-framework](https://pypi.org/project/heaven-framework/)** · PyPI | The agent framework underneath it all — what an agent *is*: configs, chains, tools, memory. |
